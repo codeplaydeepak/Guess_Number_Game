@@ -1,0 +1,51 @@
+ body {
+    font-family:black;
+    text-align: center;
+}
+
+#instructions {
+    font-size: 25px;
+    margin-bottom: 40px;
+    color: blue;
+}
+
+#guess {
+    width: 200px;
+    height:50px;
+    font-size: 35px;
+    margin-right: 30px;
+}
+
+#submit {
+    height: 40px;
+    width : 100px;
+    font-size: 30px;
+    background-color: red;
+    color: black;
+    border: black;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+#submit:hover {
+    background-color: red;
+}
+
+#result {
+    font-size: 44px;
+    font-weight: bold;
+    margin-top: 20px;
+    color: red;
+}
+body{
+    min-height: 100vh;
+    background: black;
+}
+h1{
+    color: red;
+}
+h2{
+    color: white;
+}
+
+
